@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Repos does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Issues are public, so leave out private data, such as the names
+        or addresses of private repositories.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you did, and what Repos did then. You can attach screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open a repository.
+        2.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: about
+    attributes:
+      label: About Repos
+      description: Open About Repos, click Copy Info, and paste the text here.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: Where did you get Repos?
+      options:
+        - Mac App Store
+        - Microsoft Store
+        - Other
+    validations:
+      required: true

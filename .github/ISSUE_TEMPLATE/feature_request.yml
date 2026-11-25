@@ -1,0 +1,15 @@
+name: Feature request
+description: An idea that would make Repos better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Repos to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: The work that it would help with.
