@@ -9,15 +9,49 @@ Repos is in development.
 
 - [Report a bug](https://github.com/ajhsu/repos/issues/new?template=bug_report.yml)
 - [Suggest a feature](https://github.com/ajhsu/repos/issues/new?template=feature_request.yml)
-- [Support page](https://ajhsu.github.io/repos/)
-- [Privacy policy](https://ajhsu.github.io/repos/privacy.html): Repos collects no data.
+- [Support page](https://repos-app.com/)
+- [Privacy policy](https://repos-app.com/privacy): Repos collects no data.
 
 Before you report a bug, search the [open issues](https://github.com/ajhsu/repos/issues). Issues are
 public, so leave out private data, such as the names of private repositories.
 
 ## This repository
 
-This repository holds the website, in `docs/`, and the issue tracker. The source code of Repos is
-not public.
+This repository holds the website and the issue tracker. The source code of Repos is not public.
+
+## The website
+
+Cloudflare hosts the website, https://repos-app.com/, as static files on Workers, the current form
+of Cloudflare Pages.
+
+- `public`: the site. Cloudflare serves this folder.
+  - `index.html`: the support page.
+  - `privacy.html`: the privacy policy, at https://repos-app.com/privacy.
+  - `404.html`: the page for a missing address.
+  - `site.css`: the styles of the three pages.
+  - `_headers`: the security headers. The site has no scripts and loads nothing from other
+    websites.
+- `wrangler.jsonc`: the Worker `repos-app`. It serves `public` on repos-app.com, with no
+  workers.dev address and no request logs.
+- `www`: the Worker `repos-app-www`. It redirects www.repos-app.com to repos-app.com, because
+  static files cannot redirect by host name.
+- `docs`: redirects for the old GitHub Pages addresses, https://ajhsu.github.io/repos/. Version
+  1.0.0 of Repos links its privacy policy there.
+
+## Deploy
+
+Wrangler, the Cloudflare command-line tool, deploys each Worker and connects its domain.
+Cloudflare makes the DNS records and the certificates:
+
+```powershell
+npx wrangler login
+npx wrangler deploy
+cd www
+npx wrangler deploy
+```
+
+On Windows on ARM64, Wrangler needs the x64 package of workerd to start, even though a deploy
+does not run it. Install it with `npm install @cloudflare/workerd-windows-64 --force`, at the
+version of the `workerd` package next to it.
 
 © 2026 AJ Hsu. All rights reserved.
