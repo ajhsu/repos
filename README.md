@@ -31,8 +31,8 @@ of Cloudflare Pages.
   - `site.css`: the styles of the three pages. Light and Dark follow the system's setting.
   - `assets`: the app icon, Microsoft's Store badge, the screenshots, and `og.jpg`, the picture
     for link previews.
-  - `_headers`: the security headers. The site has no scripts and loads nothing from other
-    websites.
+  - `_headers`: the security headers. The only script is the Cloudflare Web Analytics beacon, which
+    Cloudflare adds to each page.
 - `wrangler.jsonc`: the Worker `repos-app`. It serves `public` on repos-app.com, with no
   workers.dev address and no request logs.
 - `www`: the Worker `repos-app-www`. It redirects www.repos-app.com to repos-app.com, because
