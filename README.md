@@ -9,7 +9,7 @@ Repos is in development.
 
 - [Report a bug](https://github.com/ajhsu/repos/issues/new?template=bug_report.yml)
 - [Suggest a feature](https://github.com/ajhsu/repos/issues/new?template=feature_request.yml)
-- [Support page](https://repos-app.com/)
+- [Website](https://repos-app.com/): the features, the downloads, and help.
 - [Privacy policy](https://repos-app.com/privacy): Repos collects no data.
 
 Before you report a bug, search the [open issues](https://github.com/ajhsu/repos/issues). Issues are
@@ -25,10 +25,12 @@ Cloudflare hosts the website, https://repos-app.com/, as static files on Workers
 of Cloudflare Pages.
 
 - `public`: the site. Cloudflare serves this folder.
-  - `index.html`: the support page.
+  - `index.html`: the home page, with the features, the downloads, and help and feedback.
   - `privacy.html`: the privacy policy, at https://repos-app.com/privacy.
   - `404.html`: the page for a missing address.
-  - `site.css`: the styles of the three pages.
+  - `site.css`: the styles of the three pages. Light and Dark follow the system's setting.
+  - `assets`: the app icon, Microsoft's Store badge, the screenshots, and `og.jpg`, the picture
+    for link previews.
   - `_headers`: the security headers. The site has no scripts and loads nothing from other
     websites.
 - `wrangler.jsonc`: the Worker `repos-app`. It serves `public` on repos-app.com, with no
@@ -37,6 +39,14 @@ of Cloudflare Pages.
   static files cannot redirect by host name.
 - `docs`: redirects for the old GitHub Pages addresses, https://ajhsu.github.io/repos/. Version
   1.0.0 of Repos links its privacy policy there.
+
+Each screenshot comes in two WebP copies, 1400 and 2400 pixels wide, so that a screen loads the
+size that it needs. To replace one, make both copies from a PNG of 2800 pixels:
+
+```powershell
+ffmpeg -i shot.png -vf scale=1400:-1:flags=lanczos -c:v libwebp -quality 88 -preset text shot-1400.webp
+ffmpeg -i shot.png -vf scale=2400:-1:flags=lanczos -c:v libwebp -quality 88 -preset text shot-2400.webp
+```
 
 ## Deploy
 

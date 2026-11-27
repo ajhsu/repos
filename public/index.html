@@ -3,31 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Repos support</title>
+<title>Repos: a fast Git client for macOS and Windows</title>
+<meta name="description" content="Repos is a desktop Git client, built for speed in very large repositories and diffs. It shows your history as one clear graph, and it collects no data.">
 <link rel="canonical" href="https://repos-app.com/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="stylesheet" href="/site.css">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://repos-app.com/">
+<meta property="og:site_name" content="Repos">
+<meta property="og:title" content="Repos: a fast Git client for macOS and Windows">
+<meta property="og:description" content="Fast, even in very large repositories. One clear graph of your history, and every Git workflow a click away.">
+<meta property="og:image" content="https://repos-app.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Repos: fast, even in very large repositories. A screenshot of the history graph.">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<main>
-<h1>Repos</h1>
-<p class="muted">A fast Git client for macOS and Windows.</p>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="26" height="26">Repos</a>
+    <nav aria-label="Sections"><a href="/#features">Features</a><a href="/#privacy">Privacy</a><a href="/#download">Download</a><a href="/#support">Support</a></nav>
+    <a class="get-pill" href="/#download">Get</a>
+  </div>
+</header>
 
-<h2>Support</h2>
-<p>To report a problem or to suggest a feature, open an issue on GitHub. You need a GitHub
-account.</p>
-<ul>
-<li><a href="https://github.com/ajhsu/repos/issues/new?template=bug_report.yml">Report a bug</a></li>
-<li><a href="https://github.com/ajhsu/repos/issues/new?template=feature_request.yml">Suggest a feature</a></li>
-<li><a href="https://github.com/ajhsu/repos/issues">See the open issues</a></li>
-</ul>
-<p>When you report a problem, open About Repos and click Copy Info. Paste the text into your report.
-It names your version of Repos, your system, and your version of git. Issues are public, so leave
-out private data, such as the names of private repositories.</p>
+<main id="main">
+  <section class="hero">
+    <img class="icon" src="/assets/icon.svg" alt="" width="128" height="128">
+    <div class="wrap">
+      <h1>Repos</h1>
+      <p class="sub">A fast Git client, with <span>one clear graph of your history.</span></p>
+      <p class="lead">Repos is built for speed in very large repositories and very large diffs, on macOS and Windows. It runs the git on your computer, and it collects no data.</p>
+      <div class="cta">
+        <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+        <p class="soon"><b>Mac</b> coming soon</p>
+      </div>
+    </div>
+    <div class="shot"><img src="/assets/history-light-1400.webp" srcset="/assets/history-light-1400.webp 1400w, /assets/history-light-2400.webp 2400w" sizes="(max-width: 1248px) calc(100vw - 48px), 1200px" width="2800" height="1800" fetchpriority="high" alt="Repos on macOS: the history of a project as one graph of its branches and merges."></div>
+  </section>
 
-<h2>Privacy</h2>
-<p>Repos collects no data. The <a href="/privacy">privacy policy</a> has the details.</p>
+  <section class="chapter" id="features">
+    <div class="wrap">
+      <div class="narrow">
+        <p class="label">Local changes</p>
+        <h2>Stage single lines.</h2>
+        <p>Stage or discard whole files, or only the lines that you select. Commit, amend, or commit and push in one step, and undo the last local write.</p>
+      </div>
+      <div class="shot"><img src="/assets/changes-light-1400.webp" srcset="/assets/changes-light-1400.webp 1400w, /assets/changes-light-2400.webp 2400w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2800" height="1800" loading="lazy" decoding="async" alt="The local changes of a project in Repos, with the diff of one file."></div>
+    </div>
+  </section>
 
-<footer>© 2026 AJ Hsu</footer>
+  <section class="chapter plain">
+    <div class="wrap">
+      <div class="narrow">
+        <p class="label">Search</p>
+        <h2>Find any commit.</h2>
+        <p>Search marks the commits that match, and steps from one match to the next. Blame, file history, folder history, and the reflog are there too.</p>
+      </div>
+      <div class="shot"><img src="/assets/search-light-1400.webp" srcset="/assets/search-light-1400.webp 1400w, /assets/search-light-2400.webp 2400w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2800" height="1800" loading="lazy" decoding="async" alt="A search in the history of Repos, with the matching commits marked."></div>
+    </div>
+  </section>
+
+  <section class="chapter dark">
+    <div class="wrap">
+      <div class="narrow">
+        <p class="label">Keyboard</p>
+        <h2>Made for the keyboard.</h2>
+        <p>The command palette reaches every command, branch, and commit. Press <kbd>⌘P</kbd> on a Mac or <kbd>Ctrl+P</kbd> on Windows.</p>
+      </div>
+      <div class="shot"><img src="/assets/palette-dark-1400.webp" srcset="/assets/palette-dark-1400.webp 1400w, /assets/palette-dark-2400.webp 2400w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2800" height="1800" loading="lazy" decoding="async" alt="The command palette of Repos, in the Dark theme."></div>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="wrap">
+      <div class="narrow">
+        <p class="label">Themes</p>
+        <h2>Thirty themes.</h2>
+        <p>From Light and Dark to two high-contrast themes. Repos follows the light or dark setting of your system, or keeps the one that you choose.</p>
+      </div>
+      <div class="shot"><img src="/assets/history-dark-1400.webp" srcset="/assets/history-dark-1400.webp 1400w, /assets/history-dark-2400.webp 2400w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" width="2800" height="1800" loading="lazy" decoding="async" alt="The history in Repos, in the Dark theme."></div>
+    </div>
+  </section>
+
+  <section class="facts" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="privacy-title">Privacy</h2>
+      <ul>
+        <li><strong>No account.</strong><span>Repos needs no account and no sign-in.</span></li>
+        <li><strong>No analytics.</strong><span>The developer receives nothing from the app.</span></li>
+        <li><strong>No ads.</strong><span>Repos is free, with no purchases inside the app.</span></li>
+      </ul>
+      <p class="after">Repos connects only to the git servers that your repositories name. <a href="/privacy">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="duo" aria-label="More features">
+    <div class="wrap">
+      <div>
+        <h2>Every workflow.</h2>
+        <p>Merge, rebase, interactive rebase, cherry-pick, revert, and reset. A conflict resolver shows Ours, Result, and Theirs side by side. Fetch, pull, and push with progress that you can cancel.</p>
+      </div>
+      <div>
+        <h2>Your own git.</h2>
+        <p>Repos runs the git on your computer, so your settings, credential helpers, SSH keys, and hooks work as they do in a terminal. It warns you when your git lacks a security fix, and asks in a dialog when git needs a password.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="narrow">
+        <h2 id="download-title">Get Repos.</h2>
+        <p>Free, for macOS and Windows.</p>
+      </div>
+      <div class="platforms">
+        <article class="platform">
+          <h3>Windows</h3>
+          <dl>
+            <dt>System</dt><dd>Windows 10 version 1903 or later, and Windows 11</dd>
+            <dt>Git</dt><dd>Git for Windows 2.43.1 or later. Without it, Repos shows a setup page with a link to the download.</dd>
+          </dl>
+          <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+        </article>
+        <article class="platform">
+          <h3>Mac <small>Coming soon</small></h3>
+          <dl>
+            <dt>System</dt><dd>macOS 12 Monterey or later, on Apple silicon and Intel</dd>
+            <dt>Git</dt><dd>Git 2.43.1 or later. If your Mac has none, Repos offers to install Apple's Command Line Tools, which include git.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="help" id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <div class="narrow">
+        <h2 id="support-title">Help and feedback.</h2>
+        <p>Open an issue on GitHub to report a problem or to suggest a feature. You need a GitHub account. In your report, paste the text of Copy Info, from About Repos. Issues are public, so leave out private data.</p>
+        <ul class="more">
+          <li><a href="https://github.com/ajhsu/repos/issues/new?template=bug_report.yml">Report a bug</a></li>
+          <li><a href="https://github.com/ajhsu/repos/issues/new?template=feature_request.yml">Suggest a feature</a></li>
+          <li><a href="https://github.com/ajhsu/repos/issues">See the open issues</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 AJ Hsu</span>
+    <nav aria-label="Footer"><a href="/privacy">Privacy policy</a><a href="/#support">Support</a><a href="https://github.com/ajhsu/repos">GitHub</a></nav>
+  </div>
+</footer>
 </body>
 </html>
