@@ -23,7 +23,7 @@
 <div class="wrap">
 <h1>Privacy policy</h1>
 <p class="meta">Repos, a Git client for macOS and Windows, and its website repos-app.com. Effective
-27 November 2026.</p>
+28 November 2026.</p>
 
 <h2>In short</h2>
 <p>Repos collects no data. It has no accounts, no analytics, no ads, and no tracking. The developer
@@ -34,11 +34,14 @@ receives nothing from the app.</p>
 <li>The repositories that you open, with their files and their history. The history holds the names
 and e-mail addresses of the people who made each commit.</li>
 <li>Your git configuration: your name, your e-mail address, and the remotes of each repository.</li>
+<li>Your SSH keys and the list of servers that you trust, when a remote uses SSH. Git's SSH program
+reads them, and they stay on your device.</li>
 <li>The passwords, tokens, and passphrases that you type when git or SSH asks for them. Repos passes
 each answer to the program that asked, through a connection that stays on your device.</li>
 </ul>
 <p>Repos uses this data only to show your repositories and to run the git commands that you start.
-It copies the data nowhere else.</p>
+It copies the data nowhere else. The Mac App Store version reads your git settings file and your SSH
+folder only after you allow each one in its Settings.</p>
 
 <h2>What Repos sends over the network</h2>
 <p>Repos connects only to the git servers that your repositories name as remotes, such as GitHub or
@@ -49,15 +52,19 @@ privacy policy of each server covers the data that you send to it.</p>
 <h2>What Repos stores</h2>
 <ul>
 <li>A settings file with your preferences and the list of open and recent repositories. It stays on
-your device.</li>
+your device. In the Mac App Store version, it also holds bookmarks, which let Repos open the
+repositories and the files that you allowed again at the next start.</li>
 <li>Your git name and e-mail address, when you change them in Settings. Repos writes them to your git
-configuration.</li>
+configuration. The Mac App Store version writes them to a git configuration of its own, on your
+device.</li>
 </ul>
 <p>Repos stores no password, token, or passphrase. Your git may save one with its credential helper,
 such as the macOS keychain or Git Credential Manager, as your git configuration says.</p>
 <p>To delete the settings, remove the Repos settings folder:</p>
 <ul>
-<li>macOS: <code>~/Library/Application Support/repos</code>.</li>
+<li>macOS, the download: <code>~/Library/Application Support/repos</code>.</li>
+<li>macOS, the Mac App Store version:
+<code>~/Library/Containers/com.repos-app.repos/Data/Library/Application Support/repos</code>.</li>
 <li>Windows: <code>%LOCALAPPDATA%\Packages\AJ.H.Repos_6xqsshwnacr90\LocalState</code>. When you
 uninstall Repos, Windows removes this folder.</li>
 </ul>
