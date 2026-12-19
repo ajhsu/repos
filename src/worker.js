@@ -125,8 +125,9 @@ export default {
       const scrollPct = Math.round(cleanNum(ev.sp, 0, 100));
 
       if (env.ANALYTICS) {
+        const idxKey = [SITE, evType, target, placement].filter(Boolean).join(":").slice(0, 96);
         env.ANALYTICS.writeDataPoint({
-          indexes: [SITE],
+          indexes: [idxKey],
           blobs: [
             SITE,
             evType,
