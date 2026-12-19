@@ -3,14 +3,15 @@
 Repos is a fast Git client for macOS and Windows. Its first goal is speed in very large
 repositories and very large diffs.
 
-Repos is in development.
+- [Website](https://repos-app.com/): the features, the downloads, and help.
+- [Mac App Store](https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12)
+- [Microsoft Store](https://apps.microsoft.com/detail/9PH4B1XQX7SM)
+- [Privacy policy](https://repos-app.com/privacy): Repos collects no data.
 
 ## Help and feedback
 
 - [Report a bug](https://github.com/ajhsu/repos/issues/new?template=bug_report.yml)
 - [Suggest a feature](https://github.com/ajhsu/repos/issues/new?template=feature_request.yml)
-- [Website](https://repos-app.com/): the features, the downloads, and help.
-- [Privacy policy](https://repos-app.com/privacy): Repos collects no data.
 
 Before you report a bug, search the [open issues](https://github.com/ajhsu/repos/issues). Issues are
 public, so leave out private data, such as the names of private repositories.
@@ -29,8 +30,8 @@ of Cloudflare Pages.
   - `privacy.html`: the privacy policy, at https://repos-app.com/privacy.
   - `404.html`: the page for a missing address.
   - `site.css`: the styles of the three pages. Light and Dark follow the system's setting.
-  - `assets`: the app icon, Microsoft's Store badge, the screenshots, and `og.jpg`, the picture
-    for link previews.
+  - `assets`: the app icon, the Mac App Store and Microsoft Store badges, the screenshots, and
+    `og.jpg`, the picture for link previews.
   - `_headers`: the security headers. The only script is the Cloudflare Web Analytics beacon, which
     Cloudflare adds to each page.
 - `wrangler.jsonc`: the Worker `repos-app`. It serves `public` on repos-app.com, with no

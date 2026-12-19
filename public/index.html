@@ -39,10 +39,10 @@
     <div class="wrap">
       <h1>Repos</h1>
       <p class="sub">A fast Git client, with <span>one clear graph of your history.</span></p>
-      <p class="lead">Repos is built for speed in very large repositories and very large diffs, on macOS and Windows. It runs the git on your computer, and it collects no data.</p>
+      <p class="lead">Repos is built for speed in very large repositories and very large diffs, on macOS and Windows. It is free, needs no account, and collects no data.</p>
       <div class="cta">
+        <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
         <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
-        <p class="soon"><b>Mac</b> coming soon</p>
       </div>
     </div>
     <div class="shot"><img src="/assets/history-light-1400.webp" srcset="/assets/history-light-1400.webp 1400w, /assets/history-light-2400.webp 2400w" sizes="(max-width: 1248px) calc(100vw - 48px), 1200px" width="2800" height="1800" fetchpriority="high" alt="Repos on macOS: the history of a project as one graph of its branches and merges."></div>
@@ -111,8 +111,8 @@
         <p>Merge, rebase, interactive rebase, cherry-pick, revert, and reset. A conflict resolver shows Ours, Result, and Theirs side by side. Fetch, pull, and push with progress that you can cancel.</p>
       </div>
       <div>
-        <h2>Your own git.</h2>
-        <p>Repos runs the git on your computer, so your settings, credential helpers, SSH keys, and hooks work as they do in a terminal. It warns you when your git lacks a security fix, and asks in a dialog when git needs a password.</p>
+        <h2>Real git.</h2>
+        <p>On the Mac, Repos includes git, and you can allow your git settings and SSH keys in Settings. On Windows, Repos runs Git for Windows on your computer and warns you when it lacks a security fix. On both, Repos asks in a dialog when git needs a password.</p>
       </div>
     </div>
   </section>
@@ -125,19 +125,20 @@
       </div>
       <div class="platforms">
         <article class="platform">
+          <h3>Mac</h3>
+          <dl>
+            <dt>System</dt><dd>macOS 12 Monterey or later, on Apple silicon and Intel</dd>
+            <dt>Git</dt><dd>Included in the app, so Repos works right away. In Settings, you can allow Repos to read your git settings file and your SSH folder.</dd>
+          </dl>
+          <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
+        </article>
+        <article class="platform">
           <h3>Windows</h3>
           <dl>
             <dt>System</dt><dd>Windows 10 version 1903 or later, and Windows 11</dd>
             <dt>Git</dt><dd>Git for Windows 2.43.1 or later. Without it, Repos shows a setup page with a link to the download.</dd>
           </dl>
           <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
-        </article>
-        <article class="platform">
-          <h3>Mac <small>Coming soon</small></h3>
-          <dl>
-            <dt>System</dt><dd>macOS 12 Monterey or later, on Apple silicon and Intel</dd>
-            <dt>Git</dt><dd>Git 2.43.1 or later. If your Mac has none, Repos offers to install Apple's Command Line Tools, which include git.</dd>
-          </dl>
         </article>
       </div>
     </div>
