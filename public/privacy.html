@@ -15,15 +15,15 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="26" height="26">Repos</a>
-    <nav aria-label="Sections"><a href="/#features">Features</a><a href="/#privacy">Privacy</a><a href="/#download">Download</a><a href="/#support">Support</a></nav>
-    <a class="get-pill" href="/#download">Get</a>
+    <nav aria-label="Sections"><a href="/#features" data-track-target="nav" data-track-placement="header" data-track-detail="features">Features</a><a href="/#privacy" data-track-target="nav" data-track-placement="header" data-track-detail="privacy">Privacy</a><a href="/#download" data-track-target="nav" data-track-placement="header" data-track-detail="download">Download</a><a href="/#support" data-track-target="nav" data-track-placement="header" data-track-detail="support">Support</a></nav>
+    <a class="get-pill" href="/#download" data-track-target="nav" data-track-placement="header" data-track-detail="get">Get</a>
   </div>
 </header>
 <main id="main" class="doc">
 <div class="wrap">
 <h1>Privacy policy</h1>
 <p class="meta">Repos, a Git client for macOS and Windows, and its website repos-app.com. Effective
-28 November 2026.</p>
+19 December 2026.</p>
 
 <h2>In short</h2>
 <p>Repos collects no data. It has no accounts, no analytics, no ads, and no tracking. The developer
@@ -80,13 +80,18 @@ git.</p>
 code from third parties.</p>
 
 <h2>This website</h2>
-<p>The website repos-app.com has no cookies and no ads. It uses Cloudflare Web Analytics: a small
-script from Cloudflare counts the visits and measures how fast the pages load. It sets no cookies,
-and Cloudflare says that it collects no personal data. Cloudflare hosts the site, and handles each
-request to deliver the pages and to protect the site from attacks. For up to seven days, Cloudflare
-keeps a log of the requests, with the page, the time, the browser, and the IP address, so that the
-developer can find faults. The <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare
-Privacy Policy</a> covers that data.</p>
+<p>The website repos-app.com has no cookies, no ads, and no third-party analytics trackers. It uses
+Cloudflare Web Analytics to count visits and measure page load speed, and a small first-party script
+(<code>/track.js</code>) to send anonymous counts of page interactions—button and link clicks,
+scroll depth, which sections are viewed, and active time on the page—to our own Cloudflare Worker.
+Those counts use a random per-page-load ID kept only in memory (never saved across visits), store no
+IP address, and record only coarse details such as country, OS, browser family, viewport size, and
+referring domain. Store links may carry a campaign tag so the store reports which button led to an
+install. Cloudflare hosts the site and handles each request to deliver the pages and protect against
+attacks; for up to seven days, Cloudflare keeps a log of requests with the page, time, browser, and
+IP address so the developer can find faults. The
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> covers that
+hosting data.</p>
 
 <h2>Children</h2>
 <p>Repos collects no data from anyone, children included.</p>
@@ -97,15 +102,16 @@ This page will say what that version collects before the version ships. Each cha
 updates the date at the top.</p>
 
 <h2>Contact</h2>
-<p>For questions about this policy, see the <a href="/#support">Repos support page</a>.</p>
+<p>For questions about this policy, see the <a href="/#support" data-track-target="nav" data-track-placement="body" data-track-detail="support">Repos support page</a>.</p>
 </div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 AJ Hsu</span>
-    <nav aria-label="Footer"><a href="/privacy">Privacy policy</a><a href="/#support">Support</a><a href="https://github.com/ajhsu/repos">GitHub</a></nav>
+    <nav aria-label="Footer"><a href="/privacy">Privacy policy</a><a href="/#support" data-track-target="nav" data-track-placement="footer" data-track-detail="support">Support</a><a href="https://github.com/ajhsu/repos" data-track-target="github-repo" data-track-placement="footer">GitHub</a></nav>
   </div>
 </footer>
+<script src="/track.js" defer data-site="repos"></script>
 </body>
 </html>

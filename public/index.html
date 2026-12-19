@@ -28,8 +28,8 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="26" height="26">Repos</a>
-    <nav aria-label="Sections"><a href="/#features">Features</a><a href="/#privacy">Privacy</a><a href="/#download">Download</a><a href="/#support">Support</a></nav>
-    <a class="get-pill" href="/#download">Get</a>
+    <nav aria-label="Sections"><a href="/#features" data-track-target="nav" data-track-placement="header" data-track-detail="features">Features</a><a href="/#privacy" data-track-target="nav" data-track-placement="header" data-track-detail="privacy">Privacy</a><a href="/#download" data-track-target="nav" data-track-placement="header" data-track-detail="download">Download</a><a href="/#support" data-track-target="nav" data-track-placement="header" data-track-detail="support">Support</a></nav>
+    <a class="get-pill" href="/#download" data-track-target="nav" data-track-placement="header" data-track-detail="get">Get</a>
   </div>
 </header>
 
@@ -41,14 +41,14 @@
       <p class="sub">A fast Git client, with <span>one clear graph of your history.</span></p>
       <p class="lead">Repos is built for speed in very large repositories and very large diffs, on macOS and Windows. It is free, needs no account, and collects no data.</p>
       <div class="cta">
-        <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
-        <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+        <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12" data-track-target="mac-app-store" data-track-placement="hero"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
+        <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full&amp;cid=repos-site-hero" data-track-target="ms-store" data-track-placement="hero"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
       </div>
     </div>
     <div class="shot"><img src="/assets/history-light-1400.webp" srcset="/assets/history-light-1400.webp 1400w, /assets/history-light-2400.webp 2400w" sizes="(max-width: 1248px) calc(100vw - 48px), 1200px" width="2800" height="1800" fetchpriority="high" alt="Repos on macOS: the history of a project as one graph of its branches and merges."></div>
   </section>
 
-  <section class="chapter" id="features">
+  <section class="chapter" id="features" data-track-section="features">
     <div class="wrap">
       <div class="narrow">
         <p class="label">Local changes</p>
@@ -59,7 +59,7 @@
     </div>
   </section>
 
-  <section class="chapter plain">
+  <section class="chapter plain" id="search" data-track-section="search">
     <div class="wrap">
       <div class="narrow">
         <p class="label">Search</p>
@@ -70,7 +70,7 @@
     </div>
   </section>
 
-  <section class="chapter dark">
+  <section class="chapter dark" id="keyboard" data-track-section="keyboard">
     <div class="wrap">
       <div class="narrow">
         <p class="label">Keyboard</p>
@@ -81,7 +81,7 @@
     </div>
   </section>
 
-  <section class="chapter">
+  <section class="chapter" id="themes" data-track-section="themes">
     <div class="wrap">
       <div class="narrow">
         <p class="label">Themes</p>
@@ -92,7 +92,7 @@
     </div>
   </section>
 
-  <section class="facts" id="privacy" aria-labelledby="privacy-title">
+  <section class="facts" id="privacy" data-track-section="privacy" aria-labelledby="privacy-title">
     <div class="wrap">
       <h2 class="sr-only" id="privacy-title">Privacy</h2>
       <ul>
@@ -100,11 +100,11 @@
         <li><strong>No analytics.</strong><span>The developer receives nothing from the app.</span></li>
         <li><strong>No ads.</strong><span>Repos is free, with no purchases inside the app.</span></li>
       </ul>
-      <p class="after">Repos connects only to the git servers that your repositories name. <a href="/privacy">Read the privacy policy</a></p>
+      <p class="after">Repos connects only to the git servers that your repositories name. <a href="/privacy" data-track-target="privacy" data-track-placement="privacy-section">Read the privacy policy</a></p>
     </div>
   </section>
 
-  <section class="duo" aria-label="More features">
+  <section class="duo" id="workflows" data-track-section="workflows" aria-label="More features">
     <div class="wrap">
       <div>
         <h2>Every workflow.</h2>
@@ -117,7 +117,7 @@
     </div>
   </section>
 
-  <section class="download" id="download" aria-labelledby="download-title">
+  <section class="download" id="download" data-track-section="download" aria-labelledby="download-title">
     <div class="wrap">
       <div class="narrow">
         <h2 id="download-title">Get Repos.</h2>
@@ -130,7 +130,7 @@
             <dt>System</dt><dd>macOS 12 Monterey or later, on Apple silicon and Intel</dd>
             <dt>Git</dt><dd>Included in the app, so Repos works right away. In Settings, you can allow Repos to read your git settings file and your SSH folder.</dd>
           </dl>
-          <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
+          <a class="badge" href="https://apps.apple.com/app/repos-gui-for-git/id6839972705?mt=12" data-track-target="mac-app-store" data-track-placement="download"><img src="/assets/badge-mac.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
         </article>
         <article class="platform">
           <h3>Windows</h3>
@@ -138,21 +138,21 @@
             <dt>System</dt><dd>Windows 10 version 1903 or later, and Windows 11</dd>
             <dt>Git</dt><dd>Git for Windows 2.43.1 or later. Without it, Repos shows a setup page with a link to the download.</dd>
           </dl>
-          <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+          <a class="badge" href="https://apps.microsoft.com/detail/9PH4B1XQX7SM?referrer=appbadge&amp;mode=full&amp;cid=repos-site-download" data-track-target="ms-store" data-track-placement="download"><img src="/assets/badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="help" id="support" aria-labelledby="support-title">
+  <section class="help" id="support" data-track-section="support" aria-labelledby="support-title">
     <div class="wrap">
       <div class="narrow">
         <h2 id="support-title">Help and feedback.</h2>
         <p>Open an issue on GitHub to report a problem or to suggest a feature. You need a GitHub account. In your report, paste the text of Copy Info, from About Repos. Issues are public, so leave out private data.</p>
         <ul class="more">
-          <li><a href="https://github.com/ajhsu/repos/issues/new?template=bug_report.yml">Report a bug</a></li>
-          <li><a href="https://github.com/ajhsu/repos/issues/new?template=feature_request.yml">Suggest a feature</a></li>
-          <li><a href="https://github.com/ajhsu/repos/issues">See the open issues</a></li>
+          <li><a href="https://github.com/ajhsu/repos/issues/new?template=bug_report.yml" data-track-target="github-bug" data-track-placement="support">Report a bug</a></li>
+          <li><a href="https://github.com/ajhsu/repos/issues/new?template=feature_request.yml" data-track-target="github-feature" data-track-placement="support">Suggest a feature</a></li>
+          <li><a href="https://github.com/ajhsu/repos/issues" data-track-target="github-issues" data-track-placement="support">See the open issues</a></li>
         </ul>
       </div>
     </div>
@@ -162,8 +162,9 @@
 <footer>
   <div class="wrap">
     <span>© 2026 AJ Hsu</span>
-    <nav aria-label="Footer"><a href="/privacy">Privacy policy</a><a href="/#support">Support</a><a href="https://github.com/ajhsu/repos">GitHub</a></nav>
+    <nav aria-label="Footer"><a href="/privacy" data-track-target="privacy" data-track-placement="footer">Privacy policy</a><a href="/#support" data-track-target="nav" data-track-placement="footer" data-track-detail="support">Support</a><a href="https://github.com/ajhsu/repos" data-track-target="github-repo" data-track-placement="footer">GitHub</a></nav>
   </div>
 </footer>
+<script src="/track.js" defer data-site="repos"></script>
 </body>
 </html>

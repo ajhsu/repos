@@ -32,10 +32,15 @@ of Cloudflare Pages.
   - `site.css`: the styles of the three pages. Light and Dark follow the system's setting.
   - `assets`: the app icon, the Mac App Store and Microsoft Store badges, the screenshots, and
     `og.jpg`, the picture for link previews.
-  - `_headers`: the security headers. The only script is the Cloudflare Web Analytics beacon, which
-    Cloudflare adds to each page.
+  - `track.js`: cookieless first-party script that posts anonymous page, click, scroll, and section
+    counts to `/e`.
+  - `_headers`: the security headers, allowing only `/track.js` and Cloudflare's Web Analytics
+    beacon.
+- `src/worker.js`: handles `POST /e` and writes anonymous event counts to Cloudflare Workers
+  Analytics Engine (`site_events`). Static files continue to be served directly by Cloudflare
+  Static Assets.
 - `wrangler.jsonc`: the Worker `repos-app`. It serves `public` on repos-app.com, with no
-  workers.dev address and no request logs.
+  workers.dev address.
 - `www`: the Worker `repos-app-www`. It redirects www.repos-app.com to repos-app.com, because
   static files cannot redirect by host name.
 - `docs`: redirects for the old GitHub Pages addresses, https://ajhsu.github.io/repos/. Version

@@ -1,11 +1,19 @@
-// The site: static files only, so Cloudflare serves them with the rules of public/_headers.
+// Static files are served directly; src/worker.js handles first-party POST /e event counts.
 {
   "name": "repos-app",
+  "main": "./src/worker.js",
   "compatibility_date": "2026-11-16",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
+  "analytics_engine_datasets": [
+    {
+      "binding": "ANALYTICS",
+      "dataset": "site_events"
+    }
+  ],
   "routes": [{ "pattern": "repos-app.com", "custom_domain": true }],
   "workers_dev": false,
   "preview_urls": false,
